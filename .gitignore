@@ -1,18 +1,23 @@
-# Entorno virtual
-venv/
-
-# Archivos compilados de Python
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
 
-# Archivos de entorno
-.env
-.Python
+# Virtual environments
+venv/
+.env/
+.venv/
 
-# Archivos del sistema
-.DS_Store
-
-# Modelos
+# Modelos grandes
 models/
+
+# IDEs
+.vscode/
+.idea/
