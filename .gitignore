@@ -1,23 +1,12 @@
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.pdb
-*.egg
-*.egg-info/
-dist/
-build/
-*.log
-
-# Virtual environments
+# Virtual environment
 venv/
-.env/
 .venv/
 
 # Modelos grandes
 models/
 
-# IDEs
-.vscode/
-.idea/
+# Otros temporales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
